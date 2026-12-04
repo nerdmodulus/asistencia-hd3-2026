@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Acta de evaluación — Regular 3, Herramientas Digitales 3</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <p class="course">Herramientas Digitales 3 · Periodismo</p>
+    <h1>Evaluación<br>Regular 3</h1>
+    <p class="lede">43 estudiantes en 10 grupos, 24 de la sección martes y 19 de la sección viernes. Todas las notas aprobadas, entre 5,6 y 7,0.</p>
+    <p class="fecha">4 de diciembre de 2026</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-martes" aria-controls="panel-martes" aria-selected="true">Planilla martes</button>
+    <button role="tab" id="tab-viernes" aria-controls="panel-viernes" aria-selected="false">Planilla viernes</button>
+    <button role="tab" id="tab-criterios" aria-controls="panel-criterios" aria-selected="false">Criterio por criterio</button>
+    <button role="tab" id="tab-grupos" aria-controls="panel-grupos" aria-selected="false">Fundamento por grupo</button>
+    <button class="theme" id="theme" type="button" aria-label="Cambiar entre modo claro y oscuro">Modo oscuro</button>
+  </nav>
+
+  <section class="panel" id="panel-martes" role="tabpanel" aria-labelledby="tab-martes"></section>
+  <section class="panel" id="panel-viernes" role="tabpanel" aria-labelledby="tab-viernes" hidden></section>
+  <section class="panel" id="panel-criterios" role="tabpanel" aria-labelledby="tab-criterios" hidden></section>
+  <section class="panel" id="panel-grupos" role="tabpanel" aria-labelledby="tab-grupos" hidden></section>
+
+  <footer>Herramientas Digitales 3 · Universidad Autónoma de Chile</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

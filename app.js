@@ -281,7 +281,7 @@
       h += "<td>" + esc(r.nombre) + "</td>";
       h += "<td>" + esc(r.grupo) + "</td>";
       h += '<td class="num">' + r.pres + "/" + r.total + "</td>";
-      h += '<td class="num">' + fmt(r.part) + (r.ajustada ? '<span class="ajuste">ajustada</span>' : "") + "</td>";
+      h += '<td class="num">' + fmt(r.part) + "</td>";
       h += '<td class="num">' + fmt(r.trabajo) + "</td>";
       h += '<td class="calc">' + fmt(r.trabajo) + " × 0,6 + " + fmt(r.part) + " × 0,4 = " +
         (r.trabajo * PESO_T + r.part * PESO_P).toFixed(2).replace(".", ",") + "</td>";
